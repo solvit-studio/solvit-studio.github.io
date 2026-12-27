@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sprints 隱私權政策 (Privacy Policy) — Solvit Studio</title>
+  <meta name="description" content="Sprints iOS App Privacy Policy: Zero data collection, 100% on-device storage, and iOS Keychain credential isolation." />
+  <link rel="stylesheet" href="../../styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="../../">
+        <span class="brand-mark">S</span>
+        <span>Solvit Studio</span>
+      </a>
+      <nav class="nav-links">
+        <a href="../../">Apps</a>
+        <a href="../">Sprints</a>
+        <a class="active" href="./">Privacy</a>
+        <a href="../support/">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="eyebrow">Effective Date: December 27, 2026 · App Version 1.0+</div>
+      <h1>Sprints 隱私權政策 (Privacy Policy)</h1>
+      <p class="subtitle">
+        Solvit Studio 以「零收集、零追蹤、100% 本機優先」為最高原則設計 Sprints（Bundle ID: <code>com.sean.sprints</code>）。
+      </p>
+    </section>
+
+    <section class="prose-section">
+      <div class="callout">
+        <strong>核心摘要 (TL;DR)：</strong> 我們<strong>不會</strong>收集、傳輸、販售或分析您的任何個人資料、追蹤股票清單、投資備忘錄或 API 金鑰。Solvit Studio 沒有架設任何收集使用者資料的後端伺服器。
+      </div>
+
+      <h2>1. 我們不收集任何個人資料 (Zero Data Collection)</h2>
+      <ul>
+        <li><strong>無帳號註冊：</strong>使用 Sprints 無須註冊帳號，亦無須提供姓名、電話、電子郵件或位置資訊。</li>
+        <li><strong>無第三方追蹤與廣告 SDK：</strong>本應用程式未植入任何第三方廣告網路、跨 App 行為追蹤器或雲端分析工具（<code>NSPrivacyTracking = false</code>）。</li>
+      </ul>
+
+      <h2>2. 100% 裝置本機儲存與脫敏備份 (On-Device Storage &amp; Sanitized Backups)</h2>
+      <ul>
+        <li>您建立的所有美股追蹤區間、價格門檻、分類標籤與投資備忘錄，皆 100% 儲存在您 iOS 裝置本機沙盒（Local Storage）中。</li>
+        <li>當您主動使用「匯出 JSON 備份」功能時，檔案僅透過 iOS 系統原生分享面板（Share Sheet）由您自行決定儲存至個人檔案或 iCloud Drive，且程式會自動遞迴剝離所有金鑰欄位，確保憑證零外洩。</li>
+      </ul>
+
+      <h2>3. 選用之第三方行情 API 金鑰與 iOS Keychain 保護</h2>
+      <ul>
+        <li>Sprints 內建離線展示行情源（Demo Market Feed），無須綁定任何金鑰即可完整使用。</li>
+        <li>若您選擇在「資安設定」中綁定您個人向 Finnhub（<code>https://finnhub.io</code>）申請的 API Key，該金鑰將嚴格透過 Apple 硬體級加密保險箱 <strong>iOS Keychain（<code>SecureStore</code>）</strong> 獨立存放於您的裝置本機，絕不以明文寫入一般設定檔。</li>
+        <li>更新報價時，您的裝置會透過 HTTPS 加密連線（Header <code>X-Finnhub-Token</code>）直接向 Finnhub 請求公開股票報價，不會經過任何 Solvit Studio 伺服器。有關 Finnhub 對 API 請求之處理規範，請參閱 <a href="https://finnhub.io/privacy" target="_blank" rel="noopener noreferrer">Finnhub Privacy Policy</a>。</li>
+      </ul>
+
+      <h2>4. 本地通知與背景更新 (Local Notifications &amp; Background Fetch)</h2>
+      <p>
+        Sprints 僅使用 iOS 系統「本地通知（Local Notifications）」於您的裝置本機比對股價觸及門檻時提醒您，不涉及遠端推播伺服器（Remote Push Token）。您可隨時於 iOS 系統設定或 App 內關閉通知權限。
+      </p>
+
+      <h2>5. English Summary for App Review &amp; International Users</h2>
+      <ul>
+        <li><strong>Data Collection:</strong> Solvit Studio does <strong>not</strong> collect, store, transmit, or sell any personal data, usage analytics, device identifiers, or financial watchlists from Sprints.</li>
+        <li><strong>Local-Only Architecture:</strong> All stock price ranges, sprint histories, and notes are stored strictly locally on your iOS device.</li>
+        <li><strong>Keychain Isolation:</strong> If you optionally enter your own Finnhub API key, it is encrypted exclusively in the iOS Keychain on your device and sent directly over HTTPS to <code>https://finnhub.io</code> without passing through any developer server.</li>
+        <li><strong>Tracking:</strong> Sprints never tracks you across apps or websites owned by other companies.</li>
+      </ul>
+
+      <h2>6. 聯絡我們 (Contact Us)</h2>
+      <p>
+        若您對本隱私權政策有任何疑問，請透過我們的官方線上客服支援單聯繫 Solvit Studio：<br />
+        👉 <a href="https://github.com/solvit-studio/solvit-studio.github.io/issues/new?title=%5BPrivacy+Inquiry%5D+Sprints">提交隱私權詢問單 (Solvit Studio Official Support Tracker)</a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div>© 2026 Solvit Studio · Privacy Policy</div>
+      <div>
+        <a href="../">Sprints Overview</a> ·
+        <a href="../support/">Support Center</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
