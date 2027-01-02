@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sprints TW：台股區間防漏追 — Solvit Studio</title>
+  <meta name="description" content="台股與台灣 ETF 黏著觸價警報・6 維度波段距離排序資料庫。直連證交所與櫃買中心官方免金鑰 OpenAPI，100% 離線優先、零追蹤、一次性買斷。" />
+  <link rel="stylesheet" href="../styles.css" />
+  <style>
+    :root {
+      --bg: #081515;
+      --bg-card: #102020;
+      --bg-elevated: #172c2c;
+      --border: rgba(45, 212, 191, 0.2);
+      --accent: #2dd4bf;
+      --accent-strong: #0f766e;
+    }
+    body {
+      background: radial-gradient(circle at 50% 0%, #0d3331 0%, var(--bg) 60%);
+    }
+    .site-header {
+      background: rgba(8, 21, 21, 0.84);
+    }
+    .brand-mark {
+      background: linear-gradient(135deg, #2dd4bf 0%, #0f766e 100%);
+      color: #042f2e;
+      box-shadow: 0 4px 14px rgba(45, 212, 191, 0.32);
+    }
+    .eyebrow {
+      background: rgba(45, 212, 191, 0.14);
+      border: 1px solid rgba(45, 212, 191, 0.36);
+      color: #5eead4;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, #14b8a6 0%, #0f766e 100%);
+      color: #ffffff;
+      box-shadow: 0 8px 22px rgba(15, 118, 110, 0.42);
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="../">
+        <span class="brand-mark">S</span>
+        <span>Solvit Studio</span>
+      </a>
+      <nav class="nav-links">
+        <a href="../">Apps</a>
+        <a href="../sprints/">Sprints</a>
+        <a class="active" href="./">Sprints TW</a>
+        <a href="./privacy/">Privacy</a>
+        <a href="./support/">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="eyebrow">iOS Finance &amp; Productivity · 一次性買斷 NT$70 (US$1.99) · 官方雙源免金鑰</div>
+      <h1>Sprints TW：台股區間防漏追</h1>
+      <p class="subtitle">
+        追蹤台股與高股息／市值型 ETF 波段往往長達數週至數十週——平時不必盯盤，但當大盤劇烈震盪、多檔標的同時觸價時，傳統單次推播一旦被滑掉、隔日股價又縮回區間，就會徹底漏追。Sprints TW 以「黏著鎖定待辦警報」與「6 維度臨界距離排序」，替您守住每一檔台股與 ETF 的長線紀律。
+      </p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="./support/">使用指南與客服支援</a>
+        <a class="btn btn-secondary" href="./privacy/">隱私權政策 (Privacy Policy)</a>
+      </div>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <h3>⚡ 黏著鎖定防漏追狀態機</h3>
+        <p>
+          當 2330、0050、00878 或 00679B 突破高價或跌破低價時，卡片立即進入「黏著待處理鎖定」，記錄首次觸價時間與觸價後極值。即使股價隔日縮回區間內，仍清楚標示置頂，直到您親自「開啟下一輪區間」、「已知暫停」或「結案歸檔」。
+        </p>
+      </article>
+      <article class="card">
+        <h3>🇹🇼 專為台股與台灣 ETF 在地調校</h3>
+        <p>
+          預設符合台灣市場慣例之<strong>紅漲綠跌</strong>語意色（可一鍵切換美股綠漲紅跌）、上市（TWSE）／上櫃（TPEx）標示、新台幣升降單位排版、逼近漲跌停提醒與台股交易時段狀態燈，視覺與互動皆以台灣投資人習慣為核心。
+        </p>
+      </article>
+      <article class="card">
+        <h3>📡 官方雙源免金鑰・開箱即用</h3>
+        <p>
+          免註冊帳號、免綁定任何金鑰，預設直連臺灣證券交易所（TWSE）與證券櫃檯買賣中心（TPEx）官方 OpenAPI 取得最新交易日收盤快照；進階用戶亦可於本機 Keychain 選配個人 Fugle API Key 升級盤中即時報價。
+        </p>
+      </article>
+      <article class="card">
+        <h3>📐 雙向區間游標・洞察圖表・零追蹤</h3>
+        <p>
+          支援 6 大維度排序（智慧防漏追、距高價 %、距低價 %、已追蹤週數、當日漲跌 %、代號）、全局健康度與最接近觸價 Top 5 雷達榜，以及多輪 Sprint 時間軸與脫敏 JSON 備份。100% 離線儲存於 iPhone 本機，無訂閱、無廣告、零資料收集。
+        </p>
+      </article>
+    </section>
+
+    <section class="prose-section">
+      <h2>合規免責聲明 (Financial Disclaimer)</h2>
+      <p>
+        Sprints TW 僅供個人價格區間紀錄、策略筆記與公開市場資訊追蹤管理，不提供任何投資建議、買賣推薦或證券交易撮合服務。預設官方 OpenAPI 資料為最新交易日收盤快照，非盤中即時報價。<br />
+        <em>Sprints TW is strictly a personal price-range bookmarking and journaling utility for Taiwan stocks and ETFs. Official OpenAPI quotes reflect end-of-day closing snapshots. For informational tracking only. Not financial advice.</em>
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div>© 2027 Solvit Studio · Sprints TW for iOS</div>
+      <div>
+        <a href="./privacy/">Privacy Policy</a> ·
+        <a href="./support/">Support Center</a> ·
+        <a href="../">All Apps</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

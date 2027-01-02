@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sprints TW 客服支援與使用指南 (Support Center) — Solvit Studio</title>
+  <meta name="description" content="Official customer support, FAQ, and troubleshooting guide for Sprints TW iOS App by Solvit Studio." />
+  <link rel="stylesheet" href="../../styles.css" />
+  <style>
+    :root {
+      --bg: #081515;
+      --bg-card: #102020;
+      --bg-elevated: #172c2c;
+      --border: rgba(45, 212, 191, 0.2);
+      --accent: #2dd4bf;
+      --accent-strong: #0f766e;
+    }
+    body {
+      background: radial-gradient(circle at 50% 0%, #0d3331 0%, var(--bg) 60%);
+    }
+    .site-header {
+      background: rgba(8, 21, 21, 0.84);
+    }
+    .brand-mark {
+      background: linear-gradient(135deg, #2dd4bf 0%, #0f766e 100%);
+      color: #042f2e;
+      box-shadow: 0 4px 14px rgba(45, 212, 191, 0.32);
+    }
+    .eyebrow {
+      background: rgba(45, 212, 191, 0.14);
+      border: 1px solid rgba(45, 212, 191, 0.36);
+      color: #5eead4;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, #14b8a6 0%, #0f766e 100%);
+      color: #ffffff;
+      box-shadow: 0 8px 22px rgba(15, 118, 110, 0.42);
+    }
+    .prose-section h3 {
+      color: #5eead4;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="../../">
+        <span class="brand-mark">S</span>
+        <span>Solvit Studio</span>
+      </a>
+      <nav class="nav-links">
+        <a href="../../">Apps</a>
+        <a href="../../sprints/">Sprints</a>
+        <a href="../">Sprints TW</a>
+        <a href="../privacy/">Privacy</a>
+        <a class="active" href="./">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="eyebrow">Official Support Center · 台股版客服支援與常見問題</div>
+      <h1>Sprints TW 客服支援中心 (Support)</h1>
+      <p class="subtitle">
+        需要協助、回報問題或建議新功能？請先參考下方台股版常見問題指南，或直接開立 Solvit Studio 官方線上客服單，我們將儘速回覆您。
+      </p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="https://github.com/solvit-studio/solvit-studio.github.io/issues/new?title=%5BSprints+TW+Support%5D+&amp;body=iOS+Version%3A+%0ADevice+Model%3A+%0ASprints+TW+Version%3A+1.0.0%0A%0AQuestion+or+Issue+Description%3A%0A" target="_blank" rel="noopener noreferrer">
+          開立線上客服支援單 (Open a Support Ticket)
+        </a>
+        <a class="btn btn-secondary" href="https://github.com/solvit-studio/solvit-studio.github.io/issues" target="_blank" rel="noopener noreferrer">
+          檢視客服進度與公告
+        </a>
+      </div>
+    </section>
+
+    <section class="prose-section">
+      <h2>常見問題與操作指南 (FAQ)</h2>
+
+      <h3>Q1：剛下載 Sprints TW 需要註冊帳號或申請 API Key 嗎？</h3>
+      <p>
+        <strong>完全不需要！</strong> Sprints TW 預設直連<strong>臺灣證券交易所（TWSE）</strong>與<strong>證券櫃檯買賣中心（TPEx）</strong>官方免金鑰 OpenAPI，開箱即可直接抓取上市／上櫃個股與台灣 ETF（如 2330、0050、00878、00679B 等）的最新交易日收盤價；若處於飛航模式或無網路環境，亦可完整離線瀏覽、新增、排序與使用展示模擬。
+      </p>
+
+      <h3>Q2：如果想看盤中即時報價，該如何設定選配的 Fugle API Key？</h3>
+      <ol style="padding-left:20px; color: var(--text-secondary); margin: 10px 0;">
+        <li>前往富果行情開發者平台（Fugle Market Data）申請您個人的 API Key。</li>
+        <li>開啟 Sprints TW 底部「<strong>資安設定</strong>」分頁 ➔「<strong>盤中即時行情金鑰保險箱（選配）</strong>」。</li>
+        <li>貼上您的金鑰並點擊「<strong>驗證並存入 Keychain</strong>」，測試連線通過後即可於盤中抓取即時報價。所有金鑰皆由 iOS Keychain 硬體級加密保存，絕不上傳開發者伺服器。</li>
+      </ol>
+
+      <h3>Q3：為什麼股價已經縮回區間內，卡片還是維持黏著鎖定警報置頂？</h3>
+      <p>
+        這正是 Sprints TW 最核心的<strong>「黏著鎖定防漏追機制（Latching Alerts）」</strong>！長線追蹤最怕某日突破目標價、隔日拉回區間後就徹底遺忘。只要曾經觸價，卡片會持續保留首次觸價時間與觸價後極值，直到您親自選擇：
+      </p>
+      <ul>
+        <li><strong>開啟下一輪區間：</strong>將本輪波段寫入個股 Sprint 時間軸，設定全新高低門檻繼續巡航。</li>
+        <li><strong>已知暫停：</strong>標記已知悉本次觸價，暫停警報並保留於觀察清單。</li>
+        <li><strong>結案歸檔：</strong>結束本次波段計畫，封存至「洞察與歸檔 ➔ 已歸檔戰績庫」。</li>
+      </ul>
+
+      <h3>Q4：支援切換紅漲綠跌配色與換機資料備份嗎？</h3>
+      <p>
+        支援！Sprints TW 預設採用台灣市場慣用的<strong>紅漲綠跌</strong>，您隨時可在「<strong>資安設定</strong>」切換為美股綠漲紅跌與深／淺色外觀。換新 iPhone 時，可透過「<strong>資安設定 ➔ 匯出脫敏 JSON 備份</strong>」儲存至 iCloud Drive 或 AirDrop 至新手機還原（匯出檔會自動剝離任何 API 金鑰以維護最高資安）。
+      </p>
+
+      <div class="callout-warn">
+        <strong>非投資建議免責聲明 (Not Financial Advice)：</strong><br />
+        Sprints TW 為純個人價格區間書籤與觀察筆記工具。預設官方 OpenAPI 資料為最新交易日收盤快照，所有報價可能因交易所更新時間或網路環境存在延遲，不構成任何證券買賣建議或交易撮合服務。投資前請務必自行核實官方即時行情並審慎評估風險。
+      </div>
+    </section>
+
+    <section class="prose-section">
+      <h2>English Support Summary</h2>
+      <p>
+        Need help with <strong>Sprints TW (v1.0+)</strong>? Sprints TW works out-of-the-box with zero account registration by connecting directly to the official key-free Taiwan Stock Exchange (TWSE) and Taipei Exchange (TPEx) OpenAPIs for end-of-day closing quotes, with optional Fugle API key integration secured in the iOS Keychain.
+      </p>
+      <p style="margin-top: 10px;">
+        For bug reports, questions, or feature requests, please open an issue on our official support tracker:<br />
+        👉 <a href="https://github.com/solvit-studio/solvit-studio.github.io/issues/new?title=%5BSprints+TW+Support%5D+">https://github.com/solvit-studio/solvit-studio.github.io/issues/new</a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div>© 2027 Solvit Studio · Sprints TW Support Center</div>
+      <div>
+        <a href="../">Sprints TW Overview</a> ·
+        <a href="../privacy/">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

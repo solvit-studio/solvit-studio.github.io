@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sprints TW 隱私權政策 (Privacy Policy) — Solvit Studio</title>
+  <meta name="description" content="Sprints TW iOS App Privacy Policy: Zero data collection, 100% on-device storage, key-free official TWSE/TPEx OpenAPI, and iOS Keychain credential isolation." />
+  <link rel="stylesheet" href="../../styles.css" />
+  <style>
+    :root {
+      --bg: #081515;
+      --bg-card: #102020;
+      --bg-elevated: #172c2c;
+      --border: rgba(45, 212, 191, 0.2);
+      --accent: #2dd4bf;
+      --accent-strong: #0f766e;
+    }
+    body {
+      background: radial-gradient(circle at 50% 0%, #0d3331 0%, var(--bg) 60%);
+    }
+    .site-header {
+      background: rgba(8, 21, 21, 0.84);
+    }
+    .brand-mark {
+      background: linear-gradient(135deg, #2dd4bf 0%, #0f766e 100%);
+      color: #042f2e;
+      box-shadow: 0 4px 14px rgba(45, 212, 191, 0.32);
+    }
+    .eyebrow {
+      background: rgba(45, 212, 191, 0.14);
+      border: 1px solid rgba(45, 212, 191, 0.36);
+      color: #5eead4;
+    }
+    .prose-section h3 {
+      color: #5eead4;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="../../">
+        <span class="brand-mark">S</span>
+        <span>Solvit Studio</span>
+      </a>
+      <nav class="nav-links">
+        <a href="../../">Apps</a>
+        <a href="../../sprints/">Sprints</a>
+        <a href="../">Sprints TW</a>
+        <a class="active" href="./">Privacy</a>
+        <a href="../support/">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="eyebrow">Effective Date: January 2, 2027 · App Version 1.0+</div>
+      <h1>Sprints TW 隱私權政策 (Privacy Policy)</h1>
+      <p class="subtitle">
+        Solvit Studio 以「零收集、零追蹤、100% 本機優先」為最高原則設計 Sprints TW（Bundle ID: <code>com.sean.sprintstw</code>）。
+      </p>
+    </section>
+
+    <section class="prose-section">
+      <div class="callout">
+        <strong>核心摘要 (TL;DR)：</strong> 我們<strong>不會</strong>收集、傳輸、販售或分析您的任何個人資料、台股／ETF 追蹤清單、投資策略備忘錄或 API 金鑰。Solvit Studio 沒有架設任何收集使用者資料的後端伺服器。
+      </div>
+
+      <h2>1. 我們不收集任何個人資料 (Zero Data Collection)</h2>
+      <ul>
+        <li><strong>無帳號註冊：</strong>使用 Sprints TW 無須註冊或登入帳號，亦不會向您索取姓名、電話、電子郵件、身分證字號或定位資訊。</li>
+        <li><strong>無第三方追蹤與廣告 SDK：</strong>本應用程式未植入任何第三方廣告網路、跨 App 行為追蹤器或雲端分析工具（<code>NSPrivacyTracking = false</code>）。</li>
+      </ul>
+
+      <h2>2. 100% 裝置本機儲存與脫敏備份 (On-Device Storage &amp; Sanitized Backups)</h2>
+      <ul>
+        <li>您建立的所有台股與台灣 ETF 追蹤區間、高低門檻、多輪 Sprint 歷史紀錄、自訂標籤與備忘錄，皆 100% 儲存在您 iOS 裝置本機沙盒（Local Storage）中。</li>
+        <li>當您主動使用「匯出 JSON 備份」功能時，檔案僅透過 iOS 系統原生分享面板（Share Sheet）由您自行決定儲存至「檔案」或 iCloud Drive，且程式會自動剝離任何 API 金鑰欄位，確保憑證零外洩。</li>
+      </ul>
+
+      <h2>3. 公開行情資料源與選用 Fugle API 金鑰之 Keychain 保護</h2>
+      <ul>
+        <li><strong>預設官方雙源（免金鑰）：</strong>Sprints TW 預設由您的裝置透過 HTTPS 直接連線至臺灣證券交易所公開資訊 OpenAPI（<code>https://openapi.twse.com.tw</code>）與證券櫃檯買賣中心 OpenAPI（<code>https://www.tpex.org.tw</code>）取得最新交易日公開收盤報價，完全不經過任何 Solvit Studio 中繼伺服器，且不附帶任何個人識別資訊。</li>
+        <li><strong>選配盤中即時行情（個人 Fugle API Key）：</strong>若您選擇於「資安設定」中輸入個人向富果（Fugle Market Data）申請的 API Key，該金鑰將嚴格存放於 Apple 硬體級加密保險箱 <strong>iOS Keychain（<code>SecureStore</code>）</strong>，絕不寫入一般設定檔或 JSON 備份。報價請求僅由裝置透過 HTTPS Header（<code>X-API-KEY</code>）直連 <code>https://api.fugle.tw</code>。</li>
+      </ul>
+
+      <h2>4. 本地通知與背景巡檢 (Local Notifications &amp; Background Fetch)</h2>
+      <p>
+        Sprints TW 僅使用 iOS 原生「本地通知（Local Notifications）」與背景抓價（Background Fetch）於裝置本機判斷股價觸及門檻時提醒您，不建立遠端推播權杖（Remote Push Token），亦不傳送任何裝置識別碼至開發者。您可隨時於 iOS 系統設定或 App 內關閉通知權限。
+      </p>
+
+      <h2>5. English Summary for App Review &amp; International Users</h2>
+      <ul>
+        <li><strong>Zero Data Collection:</strong> Solvit Studio does <strong>not</strong> collect, store, transmit, or sell any personal data, analytics, device identifiers, or financial watchlists from Sprints TW (<code>com.sean.sprintstw</code>).</li>
+        <li><strong>Local-Only Architecture:</strong> All Taiwan stock/ETF price ranges, sprint histories, and personal memos remain strictly on your iOS device.</li>
+        <li><strong>Direct Public Market Feeds &amp; Keychain Isolation:</strong> Default closing prices are fetched directly over HTTPS from the official key-free Taiwan Stock Exchange (<code>openapi.twse.com.tw</code>) and Taipei Exchange (<code>www.tpex.org.tw</code>) OpenAPIs. If a user optionally supplies a personal Fugle Market Data API key, it is stored solely in the iOS Keychain and transmitted directly to <code>api.fugle.tw</code> via the HTTPS <code>X-API-KEY</code> header without touching any developer server.</li>
+        <li><strong>No Tracking:</strong> Sprints TW does not track you across apps or websites owned by other companies (<code>NSPrivacyTracking = false</code>).</li>
+      </ul>
+
+      <h2>6. 聯絡我們 (Contact Us)</h2>
+      <p>
+        若您對本隱私權政策有任何疑問，請透過 Solvit Studio 官方線上客服支援單聯繫我們：<br />
+        👉 <a href="https://github.com/solvit-studio/solvit-studio.github.io/issues/new?title=%5BPrivacy+Inquiry%5D+Sprints+TW">提交隱私權詢問單 (Solvit Studio Official Support Tracker)</a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div>© 2027 Solvit Studio · Sprints TW Privacy Policy</div>
+      <div>
+        <a href="../">Sprints TW Overview</a> ·
+        <a href="../support/">Support Center</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
