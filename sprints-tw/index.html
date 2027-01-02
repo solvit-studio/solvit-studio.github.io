@@ -5,6 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Sprints TW：台股區間防漏追 — Solvit Studio</title>
   <meta name="description" content="台股與台灣 ETF 黏著觸價警報・6 維度波段距離排序資料庫。直連證交所與櫃買中心官方免金鑰 OpenAPI，100% 離線優先、零追蹤、一次性買斷。" />
+  <link rel="icon" type="image/png" sizes="64x64" href="./favicon.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
+  <meta property="og:title" content="Sprints TW：台股區間防漏追 — Solvit Studio" />
+  <meta property="og:description" content="台股與台灣 ETF 黏著觸價警報・6 維度波段距離排序資料庫。" />
+  <meta property="og:image" content="https://solvit-studio.github.io/sprints-tw/icon.png" />
   <link rel="stylesheet" href="../styles.css" />
   <style>
     :root {
@@ -36,6 +41,23 @@
       color: #ffffff;
       box-shadow: 0 8px 22px rgba(15, 118, 110, 0.42);
     }
+    .hero-brand {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      margin-bottom: 18px;
+      flex-wrap: wrap;
+    }
+    .app-icon-hero {
+      width: 84px;
+      height: 84px;
+      border-radius: 22.5%;
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(45, 212, 191, 0.25);
+      flex-shrink: 0;
+    }
+    .hero-brand h1 {
+      margin-bottom: 0;
+    }
   </style>
 </head>
 <body>
@@ -58,7 +80,10 @@
   <main class="container">
     <section class="hero">
       <div class="eyebrow">iOS Finance &amp; Productivity · 一次性買斷 NT$60 (US$1.99) · 官方雙源免金鑰</div>
-      <h1>Sprints TW：台股區間防漏追</h1>
+      <div class="hero-brand">
+        <img class="app-icon-hero" src="./icon.png" alt="Sprints TW App Icon" width="84" height="84" />
+        <h1>Sprints TW：台股區間防漏追</h1>
+      </div>
       <p class="subtitle">
         追蹤台股與高股息／市值型 ETF 波段往往長達數週至數十週——平時不必盯盤，但當大盤劇烈震盪、多檔標的同時觸價時，傳統單次推播一旦被滑掉、隔日股價又縮回區間，就會徹底漏追。Sprints TW 以「黏著鎖定待辦警報」與「6 維度臨界距離排序」，替您守住每一檔台股與 ETF 的長線紀律。
       </p>

@@ -6,6 +6,24 @@
   <title>Solvit Studio — Privacy-First Native iOS Apps</title>
   <meta name="description" content="Solvit Studio builds focused, offline-first, privacy-respecting native iOS applications for disciplined investors and productivity workflows." />
   <link rel="stylesheet" href="./styles.css" />
+  <style>
+    .app-card-head {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 12px;
+    }
+    .app-card-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 22.5%;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35), 0 0 0 1px rgba(45, 212, 191, 0.28);
+      flex-shrink: 0;
+    }
+    .app-card-head h2 {
+      margin-bottom: 0;
+    }
+  </style>
 </head>
 <body>
   <header class="site-header">
@@ -49,7 +67,10 @@
 
       <article class="card">
         <span class="badge badge-live">iOS · Flagship Release</span>
-        <h2>Sprints TW：台股區間防漏追</h2>
+        <div class="app-card-head">
+          <img class="app-card-icon" src="./sprints-tw/icon.png" alt="Sprints TW App Icon" width="56" height="56" />
+          <h2>Sprints TW：台股區間防漏追</h2>
+        </div>
         <p>
           專為台股與台灣 ETF 波段投資人打造：直連證交所（TWSE）與櫃買中心（TPEx）官方免金鑰 OpenAPI，開箱即用，搭配翡翠青視覺、台股紅漲綠跌、黏著鎖定警報與 6 維度臨界排序。一次性買斷 NT$60（US$1.99），無訂閱無追蹤。
         </p>
