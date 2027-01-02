@@ -43,16 +43,15 @@
     <section class="prose-section">
       <h2>常見問題與操作指南 (FAQ)</h2>
 
-      <h3>Q1：剛下載 Sprints 需要註冊帳號或輸入 API Key 嗎？</h3>
+      <h3>Q1：剛下載 Sprints 需要註冊帳號或申請 API Key 才能看真實美股價嗎？</h3>
       <p>
-        <strong>完全不需要！</strong> Sprints 開箱即內建「展示行情源（Demo Feed）」與精選美股波段範例，飛航模式下也能 100% 檢視、新增、排序與體驗「黏著鎖定警報」。您隨時可以在「追蹤看板」下拉刷新體驗觸價鎖定流程。
+        <strong>完全不需要！</strong> Sprints 開箱預設已啟用<strong>「免金鑰公開美股延遲／收盤參考報價」</strong>，打開 App 下拉刷新或新增任意美股代號（如 <code>NVDA</code>、<code>AAPL</code>、<code>PLTR</code>、<code>VOO</code>）即可自動抓取最新公開價格與公司名稱，飛航模式下亦能 100% 離線檢視與手動校正價格。
       </p>
 
-      <h3>Q2：如何切換成美股真實即時報價（Live Finnhub API）？</h3>
+      <h3>Q2：進階選配：如何免費升級成盤中秒級即時報價（Live Finnhub API）？</h3>
       <ol style="padding-left:20px; color: var(--text-secondary); margin: 10px 0;">
-        <li>前往 <a href="https://finnhub.io" target="_blank" rel="noopener noreferrer">finnhub.io</a> 免費申請一組個人 API Key（每分鐘免費額度高達 60 次請求）。</li>
-        <li>開啟 Sprints 底部「<strong>資安設定</strong>」分頁 ➔「<strong>美股行情 API 金鑰保險箱</strong>」。</li>
-        <li>貼上您的金鑰並點擊「<strong>驗證並存入 Keychain</strong>」，系統連線測試成功後即自動切換為 <code>Live Finnhub</code> 真實美股報價！</li>
+        <li>開啟 Sprints 底部「<strong>資安設定</strong>」分頁，展開「<strong>30 秒免費升級盤中秒級即時報價精靈</strong>」並點擊按鈕直達 <a href="https://finnhub.io/register" target="_blank" rel="noopener noreferrer">finnhub.io/register</a>（填 Email 免信用卡即可免費取得個人 API Key，每分鐘高達 60 次請求）。</li>
+        <li>複製金鑰貼回 App 輸入框，點擊「<strong>加密綁定金鑰</strong>」，驗證成功後即自動升級為 <code>Live Finnhub 即時</code> 報價！</li>
       </ol>
 
       <h3>Q3：為什麼股價已經跌回區間內，卡片還是維持紅色／藍色警報置頂？</h3>

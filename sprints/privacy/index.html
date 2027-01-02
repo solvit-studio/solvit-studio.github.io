@@ -49,11 +49,11 @@
         <li>當您主動使用「匯出 JSON 備份」功能時，檔案僅透過 iOS 系統原生分享面板（Share Sheet）由您自行決定儲存至個人檔案或 iCloud Drive，且程式會自動遞迴剝離所有金鑰欄位，確保憑證零外洩。</li>
       </ul>
 
-      <h2>3. 選用之第三方行情 API 金鑰與 iOS Keychain 保護</h2>
+      <h2>3. 美股報價連線與選配 iOS Keychain 金鑰保護</h2>
       <ul>
-        <li>Sprints 內建離線展示行情源（Demo Market Feed），無須綁定任何金鑰即可完整使用。</li>
-        <li>若您選擇在「資安設定」中綁定您個人向 Finnhub（<code>https://finnhub.io</code>）申請的 API Key，該金鑰將嚴格透過 Apple 硬體級加密保險箱 <strong>iOS Keychain（<code>SecureStore</code>）</strong> 獨立存放於您的裝置本機，絕不以明文寫入一般設定檔。</li>
-        <li>更新報價時，您的裝置會透過 HTTPS 加密連線（Header <code>X-Finnhub-Token</code>）直接向 Finnhub 請求公開股票報價，不會經過任何 Solvit Studio 伺服器。有關 Finnhub 對 API 請求之處理規範，請參閱 <a href="https://finnhub.io/privacy" target="_blank" rel="noopener noreferrer">Finnhub Privacy Policy</a>。</li>
+        <li><strong>預設免金鑰公開報價：</strong>Sprints 開箱預設由您的裝置透過 HTTPS 直接連線公開市場行情端點取得美股延遲／收盤參考快照，過程不經過任何 Solvit Studio 後端伺服器，亦不夾帶個人識別資訊；離線飛航模式下則自動使用本機快取與內建展示行情。</li>
+        <li><strong>選配個人 Finnhub 即時金鑰：</strong>若您選擇在「資安設定」中綁定您個人向 Finnhub（<code>https://finnhub.io</code>）免費申請的 API Key 以升級盤中即時報價，該金鑰將嚴格透過 Apple 硬體級加密保險箱 <strong>iOS Keychain（<code>SecureStore</code>）</strong> 獨立存放於您的裝置本機，絕不以明文寫入一般設定檔。</li>
+        <li>更新即時報價時，您的裝置會透過 HTTPS 加密連線（Header <code>X-Finnhub-Token</code>）直接向 Finnhub 請求公開股票報價，不會經過任何 Solvit Studio 伺服器。有關 Finnhub 對 API 請求之處理規範，請參閱 <a href="https://finnhub.io/privacy" target="_blank" rel="noopener noreferrer">Finnhub Privacy Policy</a>。</li>
       </ul>
 
       <h2>4. 本地通知與背景更新 (Local Notifications &amp; Background Fetch)</h2>
@@ -65,7 +65,7 @@
       <ul>
         <li><strong>Data Collection:</strong> Solvit Studio does <strong>not</strong> collect, store, transmit, or sell any personal data, usage analytics, device identifiers, or financial watchlists from Sprints.</li>
         <li><strong>Local-Only Architecture:</strong> All stock price ranges, sprint histories, and notes are stored strictly locally on your iOS device.</li>
-        <li><strong>Keychain Isolation:</strong> If you optionally enter your own Finnhub API key, it is encrypted exclusively in the iOS Keychain on your device and sent directly over HTTPS to <code>https://finnhub.io</code> without passing through any developer server.</li>
+        <li><strong>Keyless Default &amp; Keychain Isolation:</strong> Out of the box, your device fetches public delayed/closing US market quotes directly over HTTPS without requiring an account or API key. If you optionally enter your own Finnhub API key for real-time quotes, it is encrypted exclusively in the iOS Keychain on your device and sent directly over HTTPS to <code>https://finnhub.io</code> without passing through any developer server.</li>
         <li><strong>Tracking:</strong> Sprints never tracks you across apps or websites owned by other companies.</li>
       </ul>
 
